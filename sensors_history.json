@@ -54080,34 +54080,39 @@
       "updated_at": "2026-11-29T14:56:00+03:00"
     },
     "2026-11-29T15:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -2.59,
-            -2.01
+            -2.01,
+            -2.26
           ]
         },
         "frunze": {
           "temperature_2m": [
             -3.01,
+            -3.1,
             -3.1
           ]
         },
         "east": {
           "temperature_2m": [
             -2.25,
-            -2.31
+            -2.31,
+            -2.38
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -1.72,
-            -1.79
+            -1.79,
+            -1.74
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -3.0,
             -3.0,
             -3.0
           ]
@@ -54115,17 +54120,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -4.0,
+            -4.0,
             -4.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -4.0,
+            -4.0,
             -4.0
           ]
         }
       },
-      "updated_at": "2026-11-29T15:16:00+03:00"
+      "updated_at": "2026-11-29T15:26:00+03:00"
     }
   },
   "runs": [
@@ -166280,6 +166287,32 @@
         },
         "yartemp": {
           "temperature_2m": -1.79
+        },
+        "uudl": {
+          "temperature_2m": -3.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -4.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -4.0
+        }
+      }
+    },
+    {
+      "t": "2026-11-29T15:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -2.26
+        },
+        "frunze": {
+          "temperature_2m": -3.1
+        },
+        "east": {
+          "temperature_2m": -2.38
+        },
+        "yartemp": {
+          "temperature_2m": -1.74
         },
         "uudl": {
           "temperature_2m": -3.0
