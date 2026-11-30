@@ -54286,34 +54286,39 @@
       "updated_at": "2026-12-01T00:56:00+03:00"
     },
     "2026-12-01T01:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -4.83,
-            -4.92
+            -4.92,
+            -5.04
           ]
         },
         "frunze": {
           "temperature_2m": [
             -5.24,
+            -5.26,
             -5.26
           ]
         },
         "east": {
           "temperature_2m": [
             -4.5,
-            -4.75
+            -4.75,
+            -4.94
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -4.11,
-            -4.38
+            -4.38,
+            -4.79
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -5.0,
             -5.0,
             -5.0
           ]
@@ -54321,17 +54326,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -6.0,
+            -6.0,
             -6.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -6.0,
+            -6.0,
             -6.0
           ]
         }
       },
-      "updated_at": "2026-12-01T01:16:00+03:00"
+      "updated_at": "2026-12-01T01:26:00+03:00"
     }
   },
   "runs": [
@@ -166893,6 +166900,32 @@
         },
         "yartemp": {
           "temperature_2m": -4.38
+        },
+        "uudl": {
+          "temperature_2m": -5.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -6.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -6.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-01T01:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -5.04
+        },
+        "frunze": {
+          "temperature_2m": -5.26
+        },
+        "east": {
+          "temperature_2m": -4.94
+        },
+        "yartemp": {
+          "temperature_2m": -4.79
         },
         "uudl": {
           "temperature_2m": -5.0
