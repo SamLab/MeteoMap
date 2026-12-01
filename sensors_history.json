@@ -54310,34 +54310,39 @@
       "updated_at": "2026-12-01T03:56:00+03:00"
     },
     "2026-12-01T04:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -6.57,
-            -6.63
+            -6.63,
+            -6.68
           ]
         },
         "frunze": {
           "temperature_2m": [
             -6.97,
-            -6.97
+            -6.97,
+            -7.19
           ]
         },
         "east": {
           "temperature_2m": [
             -6.75,
-            -6.81
+            -6.81,
+            -6.88
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -6.23,
-            -6.44
+            -6.44,
+            -6.56
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -7.0,
             -7.0,
             -7.0
           ]
@@ -54345,17 +54350,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -8.0,
+            -8.0,
             -8.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -9.0,
-            -9.0
+            -9.0,
+            -10.0
           ]
         }
       },
-      "updated_at": "2026-12-01T04:16:00+03:00"
+      "updated_at": "2026-12-01T04:26:00+03:00"
     }
   },
   "runs": [
@@ -166957,6 +166964,32 @@
         },
         "wu-zavolzhskoe": {
           "temperature_2m": -9.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-01T04:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -6.68
+        },
+        "frunze": {
+          "temperature_2m": -7.19
+        },
+        "east": {
+          "temperature_2m": -6.88
+        },
+        "yartemp": {
+          "temperature_2m": -6.56
+        },
+        "uudl": {
+          "temperature_2m": -7.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -8.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -10.0
         }
       }
     }
