@@ -54344,16 +54344,18 @@
       "updated_at": "2026-12-04T00:56:00+03:00"
     },
     "2026-12-04T01:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -7.9,
-            -7.87
+            -7.87,
+            -7.92
           ]
         },
         "frunze": {
           "temperature_2m": [
+            -8.07,
             -8.07,
             -8.07
           ]
@@ -54361,17 +54363,20 @@
         "east": {
           "temperature_2m": [
             -7.94,
+            -7.94,
             -7.94
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -7.03,
-            -7.25
+            -7.25,
+            -7.12
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -8.0,
             -8.0,
             -8.0
           ]
@@ -54379,17 +54384,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -9.0,
+            -9.0,
             -9.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -9.0,
+            -9.0,
             -9.0
           ]
         }
       },
-      "updated_at": "2026-12-04T01:16:00+03:00"
+      "updated_at": "2026-12-04T01:26:00+03:00"
     }
   },
   "runs": [
@@ -166894,6 +166901,32 @@
         },
         "yartemp": {
           "temperature_2m": -7.25
+        },
+        "uudl": {
+          "temperature_2m": -8.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -9.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -9.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-04T01:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -7.92
+        },
+        "frunze": {
+          "temperature_2m": -8.07
+        },
+        "east": {
+          "temperature_2m": -7.94
+        },
+        "yartemp": {
+          "temperature_2m": -7.12
         },
         "uudl": {
           "temperature_2m": -8.0
