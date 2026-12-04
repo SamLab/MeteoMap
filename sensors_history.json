@@ -1,81 +1,5 @@
 {
   "hours": {
-    "2026-11-04T15:00": {
-      "samples": 42,
-      "stations": {
-        "penaty": {
-          "temperature_2m": [
-            1.94,
-            1.95,
-            1.88,
-            1.83,
-            1.76,
-            1.67
-          ]
-        },
-        "frunze": {
-          "temperature_2m": [
-            1.5,
-            1.28,
-            1.28,
-            1.28,
-            1.13,
-            1.13
-          ]
-        },
-        "east": {
-          "temperature_2m": [
-            2.0,
-            1.75,
-            2.0,
-            1.62,
-            1.5,
-            1.5
-          ]
-        },
-        "yartemp": {
-          "temperature_2m": [
-            1.76,
-            1.53,
-            1.6,
-            1.74,
-            1.37,
-            1.29
-          ]
-        },
-        "uudl": {
-          "temperature_2m": [
-            2.0,
-            2.0,
-            2.0,
-            1.0,
-            1.0,
-            1.0
-          ]
-        },
-        "wu-ananyino": {
-          "temperature_2m": [
-            1.0,
-            1.0,
-            1.0,
-            0.0,
-            1.0,
-            1.0
-          ]
-        },
-        "wu-zavolzhskoe": {
-          "temperature_2m": [
-            1.0,
-            1.0,
-            1.0,
-            1.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "updated_at": "2026-11-04T15:56:00+03:00"
-    },
     "2026-11-04T16:00": {
       "samples": 41,
       "stations": {
@@ -54460,165 +54384,50 @@
         }
       },
       "updated_at": "2026-12-04T15:56:00+03:00"
+    },
+    "2026-12-04T16:00": {
+      "samples": 7,
+      "stations": {
+        "penaty": {
+          "temperature_2m": [
+            -5.43
+          ]
+        },
+        "frunze": {
+          "temperature_2m": [
+            -5.34
+          ]
+        },
+        "east": {
+          "temperature_2m": [
+            -4.62
+          ]
+        },
+        "yartemp": {
+          "temperature_2m": [
+            -4.29
+          ]
+        },
+        "uudl": {
+          "temperature_2m": [
+            -5.0
+          ]
+        },
+        "wu-ananyino": {
+          "temperature_2m": [
+            -5.0
+          ]
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": [
+            -7.0
+          ]
+        }
+      },
+      "updated_at": "2026-12-04T16:06:00+03:00"
     }
   },
   "runs": [
-    {
-      "t": "2026-11-04T15:07:00+03:00",
-      "stations": {
-        "penaty": {
-          "temperature_2m": 1.94
-        },
-        "frunze": {
-          "temperature_2m": 1.5
-        },
-        "east": {
-          "temperature_2m": 2.0
-        },
-        "yartemp": {
-          "temperature_2m": 1.76
-        },
-        "uudl": {
-          "temperature_2m": 2.0
-        },
-        "wu-ananyino": {
-          "temperature_2m": 1.0
-        },
-        "wu-zavolzhskoe": {
-          "temperature_2m": 1.0
-        }
-      }
-    },
-    {
-      "t": "2026-11-04T15:16:00+03:00",
-      "stations": {
-        "penaty": {
-          "temperature_2m": 1.95
-        },
-        "frunze": {
-          "temperature_2m": 1.28
-        },
-        "east": {
-          "temperature_2m": 1.75
-        },
-        "yartemp": {
-          "temperature_2m": 1.53
-        },
-        "uudl": {
-          "temperature_2m": 2.0
-        },
-        "wu-ananyino": {
-          "temperature_2m": 1.0
-        },
-        "wu-zavolzhskoe": {
-          "temperature_2m": 1.0
-        }
-      }
-    },
-    {
-      "t": "2026-11-04T15:26:00+03:00",
-      "stations": {
-        "penaty": {
-          "temperature_2m": 1.88
-        },
-        "frunze": {
-          "temperature_2m": 1.28
-        },
-        "east": {
-          "temperature_2m": 2.0
-        },
-        "yartemp": {
-          "temperature_2m": 1.6
-        },
-        "uudl": {
-          "temperature_2m": 2.0
-        },
-        "wu-ananyino": {
-          "temperature_2m": 1.0
-        },
-        "wu-zavolzhskoe": {
-          "temperature_2m": 1.0
-        }
-      }
-    },
-    {
-      "t": "2026-11-04T15:36:00+03:00",
-      "stations": {
-        "penaty": {
-          "temperature_2m": 1.83
-        },
-        "frunze": {
-          "temperature_2m": 1.28
-        },
-        "east": {
-          "temperature_2m": 1.62
-        },
-        "yartemp": {
-          "temperature_2m": 1.74
-        },
-        "uudl": {
-          "temperature_2m": 1.0
-        },
-        "wu-ananyino": {
-          "temperature_2m": 0.0
-        },
-        "wu-zavolzhskoe": {
-          "temperature_2m": 1.0
-        }
-      }
-    },
-    {
-      "t": "2026-11-04T15:46:00+03:00",
-      "stations": {
-        "penaty": {
-          "temperature_2m": 1.76
-        },
-        "frunze": {
-          "temperature_2m": 1.13
-        },
-        "east": {
-          "temperature_2m": 1.5
-        },
-        "yartemp": {
-          "temperature_2m": 1.37
-        },
-        "uudl": {
-          "temperature_2m": 1.0
-        },
-        "wu-ananyino": {
-          "temperature_2m": 1.0
-        },
-        "wu-zavolzhskoe": {
-          "temperature_2m": 0.0
-        }
-      }
-    },
-    {
-      "t": "2026-11-04T15:56:00+03:00",
-      "stations": {
-        "penaty": {
-          "temperature_2m": 1.67
-        },
-        "frunze": {
-          "temperature_2m": 1.13
-        },
-        "east": {
-          "temperature_2m": 1.5
-        },
-        "yartemp": {
-          "temperature_2m": 1.29
-        },
-        "uudl": {
-          "temperature_2m": 1.0
-        },
-        "wu-ananyino": {
-          "temperature_2m": 1.0
-        },
-        "wu-zavolzhskoe": {
-          "temperature_2m": 0.0
-        }
-      }
-    },
     {
       "t": "2026-11-04T16:06:00+03:00",
       "stations": {
@@ -167113,6 +166922,32 @@
         },
         "wu-ananyino": {
           "temperature_2m": -6.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -7.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-04T16:06:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -5.43
+        },
+        "frunze": {
+          "temperature_2m": -5.34
+        },
+        "east": {
+          "temperature_2m": -4.62
+        },
+        "yartemp": {
+          "temperature_2m": -4.29
+        },
+        "uudl": {
+          "temperature_2m": -5.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -5.0
         },
         "wu-zavolzhskoe": {
           "temperature_2m": -7.0
