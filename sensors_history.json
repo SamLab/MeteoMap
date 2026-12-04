@@ -54390,34 +54390,39 @@
       "updated_at": "2026-12-04T23:56:00+03:00"
     },
     "2026-12-05T00:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -4.97,
-            -4.97
+            -4.97,
+            -4.95
           ]
         },
         "frunze": {
           "temperature_2m": [
             -5.26,
-            -5.26
+            -5.26,
+            -5.2
           ]
         },
         "east": {
           "temperature_2m": [
             -4.38,
+            -4.56,
             -4.56
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -3.73,
-            -3.34
+            -3.34,
+            -3.72
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -5.0,
             -5.0,
             -5.0
           ]
@@ -54425,17 +54430,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -6.0,
-            -6.0
+            -6.0,
+            -5.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -6.0,
+            -6.0,
             -6.0
           ]
         }
       },
-      "updated_at": "2026-12-05T00:16:00+03:00"
+      "updated_at": "2026-12-05T00:26:00+03:00"
     }
   },
   "runs": [
@@ -166992,6 +166999,32 @@
         },
         "wu-ananyino": {
           "temperature_2m": -6.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -6.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-05T00:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -4.95
+        },
+        "frunze": {
+          "temperature_2m": -5.2
+        },
+        "east": {
+          "temperature_2m": -4.56
+        },
+        "yartemp": {
+          "temperature_2m": -3.72
+        },
+        "uudl": {
+          "temperature_2m": -5.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -5.0
         },
         "wu-zavolzhskoe": {
           "temperature_2m": -6.0
