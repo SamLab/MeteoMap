@@ -54373,16 +54373,18 @@
       "updated_at": "2026-12-04T07:56:00+03:00"
     },
     "2026-12-04T08:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -6.86,
-            -6.81
+            -6.81,
+            -6.78
           ]
         },
         "frunze": {
           "temperature_2m": [
+            -7.04,
             -7.04,
             -7.04
           ]
@@ -54390,17 +54392,20 @@
         "east": {
           "temperature_2m": [
             -6.62,
+            -6.56,
             -6.56
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -5.88,
-            -5.86
+            -5.86,
+            -5.79
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -7.0,
             -7.0,
             -7.0
           ]
@@ -54408,17 +54413,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -7.0,
+            -7.0,
             -7.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -8.0,
+            -8.0,
             -8.0
           ]
         }
       },
-      "updated_at": "2026-12-04T08:16:00+03:00"
+      "updated_at": "2026-12-04T08:26:00+03:00"
     }
   },
   "runs": [
@@ -166952,6 +166959,32 @@
         },
         "yartemp": {
           "temperature_2m": -5.86
+        },
+        "uudl": {
+          "temperature_2m": -7.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -7.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -8.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-04T08:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -6.78
+        },
+        "frunze": {
+          "temperature_2m": -7.04
+        },
+        "east": {
+          "temperature_2m": -6.56
+        },
+        "yartemp": {
+          "temperature_2m": -5.79
         },
         "uudl": {
           "temperature_2m": -7.0
