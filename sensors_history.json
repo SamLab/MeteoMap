@@ -54376,10 +54376,11 @@
       "updated_at": "2026-12-05T16:56:00+03:00"
     },
     "2026-12-05T17:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
+            -3.52,
             -3.52,
             -3.52
           ]
@@ -54387,23 +54388,27 @@
         "frunze": {
           "temperature_2m": [
             -3.72,
-            -3.72
+            -3.72,
+            -3.78
           ]
         },
         "east": {
           "temperature_2m": [
             -3.12,
-            -3.19
+            -3.19,
+            -3.31
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -2.6,
-            -2.61
+            -2.61,
+            -2.48
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -4.0,
             -4.0,
             -4.0
           ]
@@ -54411,17 +54416,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -4.0,
+            -4.0,
             -4.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -4.0,
+            -4.0,
             -4.0
           ]
         }
       },
-      "updated_at": "2026-12-05T17:16:00+03:00"
+      "updated_at": "2026-12-05T17:26:00+03:00"
     }
   },
   "runs": [
@@ -166893,6 +166900,32 @@
         },
         "yartemp": {
           "temperature_2m": -2.61
+        },
+        "uudl": {
+          "temperature_2m": -4.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -4.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -4.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-05T17:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -3.52
+        },
+        "frunze": {
+          "temperature_2m": -3.78
+        },
+        "east": {
+          "temperature_2m": -3.31
+        },
+        "yartemp": {
+          "temperature_2m": -2.48
         },
         "uudl": {
           "temperature_2m": -4.0
