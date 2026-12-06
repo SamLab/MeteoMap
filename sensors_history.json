@@ -54263,16 +54263,18 @@
       "updated_at": "2026-12-06T06:56:00+03:00"
     },
     "2026-12-06T07:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -4.12,
+            -4.13,
             -4.13
           ]
         },
         "frunze": {
           "temperature_2m": [
+            -4.58,
             -4.58,
             -4.58
           ]
@@ -54280,17 +54282,20 @@
         "east": {
           "temperature_2m": [
             -4.0,
-            -3.94
+            -3.94,
+            -4.06
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -3.48,
-            -3.41
+            -3.41,
+            -3.45
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -4.0,
             -4.0,
             -4.0
           ]
@@ -54298,17 +54303,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -5.0,
+            -5.0,
             -5.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -5.0,
+            -5.0,
             -5.0
           ]
         }
       },
-      "updated_at": "2026-12-06T07:16:00+03:00"
+      "updated_at": "2026-12-06T07:22:00+03:00"
     }
   },
   "runs": [
@@ -166551,6 +166558,32 @@
         },
         "yartemp": {
           "temperature_2m": -3.41
+        },
+        "uudl": {
+          "temperature_2m": -4.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -5.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -5.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-06T07:22:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -4.13
+        },
+        "frunze": {
+          "temperature_2m": -4.58
+        },
+        "east": {
+          "temperature_2m": -4.06
+        },
+        "yartemp": {
+          "temperature_2m": -3.45
         },
         "uudl": {
           "temperature_2m": -4.0
