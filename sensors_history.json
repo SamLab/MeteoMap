@@ -54219,25 +54219,28 @@
       "updated_at": "2026-12-08T02:56:00+03:00"
     },
     "2026-12-08T03:00": {
-      "samples": 21,
+      "samples": 28,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -1.02,
             -1.01,
-            -0.99
+            -0.99,
+            -1.01
           ]
         },
         "frunze": {
           "temperature_2m": [
             -1.28,
             -1.28,
+            -1.24,
             -1.24
           ]
         },
         "east": {
           "temperature_2m": [
             -0.88,
+            -1.0,
             -1.0,
             -1.0
           ]
@@ -54246,11 +54249,13 @@
           "temperature_2m": [
             -0.22,
             -0.28,
+            -0.52,
             -0.52
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -1.0,
             -1.0,
             -1.0,
             -1.0
@@ -54260,6 +54265,7 @@
           "temperature_2m": [
             -2.0,
             -2.0,
+            -2.0,
             -2.0
           ]
         },
@@ -54267,11 +54273,12 @@
           "temperature_2m": [
             -2.0,
             -2.0,
+            -2.0,
             -2.0
           ]
         }
       },
-      "updated_at": "2026-12-08T03:26:00+03:00"
+      "updated_at": "2026-12-08T03:36:00+03:00"
     }
   },
   "runs": [
@@ -166374,6 +166381,32 @@
       "stations": {
         "penaty": {
           "temperature_2m": -0.99
+        },
+        "frunze": {
+          "temperature_2m": -1.24
+        },
+        "east": {
+          "temperature_2m": -1.0
+        },
+        "yartemp": {
+          "temperature_2m": -0.52
+        },
+        "uudl": {
+          "temperature_2m": -1.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -2.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -2.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-08T03:36:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -1.01
         },
         "frunze": {
           "temperature_2m": -1.24
