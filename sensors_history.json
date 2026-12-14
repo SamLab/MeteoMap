@@ -54109,16 +54109,18 @@
       "updated_at": "2026-12-14T12:56:00+03:00"
     },
     "2026-12-14T13:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -2.8,
-            -2.89
+            -2.89,
+            -2.8
           ]
         },
         "frunze": {
           "temperature_2m": [
+            -3.15,
             -3.15,
             -3.15
           ]
@@ -54126,17 +54128,20 @@
         "east": {
           "temperature_2m": [
             -2.44,
-            -2.25
+            -2.25,
+            -2.5
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -1.1,
-            -1.2
+            -1.2,
+            -1.26
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -3.0,
             -3.0,
             -3.0
           ]
@@ -54144,17 +54149,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -4.0,
+            -4.0,
             -4.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -4.0,
+            -4.0,
             -4.0
           ]
         }
       },
-      "updated_at": "2026-12-14T13:16:00+03:00"
+      "updated_at": "2026-12-14T13:26:00+03:00"
     }
   },
   "runs": [
@@ -165852,6 +165859,32 @@
         },
         "yartemp": {
           "temperature_2m": -1.2
+        },
+        "uudl": {
+          "temperature_2m": -3.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -4.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -4.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-14T13:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -2.8
+        },
+        "frunze": {
+          "temperature_2m": -3.15
+        },
+        "east": {
+          "temperature_2m": -2.5
+        },
+        "yartemp": {
+          "temperature_2m": -1.26
         },
         "uudl": {
           "temperature_2m": -3.0
