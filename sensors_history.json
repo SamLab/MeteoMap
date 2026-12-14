@@ -54102,16 +54102,18 @@
       "updated_at": "2026-12-14T15:56:00+03:00"
     },
     "2026-12-14T16:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -3.44,
-            -3.49
+            -3.49,
+            -3.52
           ]
         },
         "frunze": {
           "temperature_2m": [
+            -3.7,
             -3.7,
             -3.7
           ]
@@ -54119,17 +54121,20 @@
         "east": {
           "temperature_2m": [
             -3.31,
+            -3.31,
             -3.31
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -2.62,
-            -2.38
+            -2.38,
+            -2.42
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -4.0,
             -4.0,
             -4.0
           ]
@@ -54137,17 +54142,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -4.0,
+            -4.0,
             -4.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -5.0,
+            -5.0,
             -5.0
           ]
         }
       },
-      "updated_at": "2026-12-14T16:16:00+03:00"
+      "updated_at": "2026-12-14T16:26:00+03:00"
     }
   },
   "runs": [
@@ -165819,6 +165826,32 @@
         },
         "yartemp": {
           "temperature_2m": -2.38
+        },
+        "uudl": {
+          "temperature_2m": -4.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -4.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -5.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-14T16:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -3.52
+        },
+        "frunze": {
+          "temperature_2m": -3.7
+        },
+        "east": {
+          "temperature_2m": -3.31
+        },
+        "yartemp": {
+          "temperature_2m": -2.42
         },
         "uudl": {
           "temperature_2m": -4.0
