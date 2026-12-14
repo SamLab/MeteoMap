@@ -54109,10 +54109,11 @@
       "updated_at": "2026-12-14T08:56:00+03:00"
     },
     "2026-12-14T09:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
+            -4.03,
             -4.03,
             -4.03
           ]
@@ -54120,23 +54121,27 @@
         "frunze": {
           "temperature_2m": [
             -4.12,
-            -4.12
+            -4.12,
+            -4.08
           ]
         },
         "east": {
           "temperature_2m": [
             -3.62,
-            -3.62
+            -3.62,
+            -3.69
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -2.98,
+            -2.87,
             -2.87
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -4.0,
             -4.0,
             -4.0
           ]
@@ -54144,17 +54149,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -4.0,
+            -5.0,
             -5.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -5.0,
+            -5.0,
             -5.0
           ]
         }
       },
-      "updated_at": "2026-12-14T09:16:00+03:00"
+      "updated_at": "2026-12-14T09:26:00+03:00"
     }
   },
   "runs": [
@@ -165849,6 +165856,32 @@
         },
         "east": {
           "temperature_2m": -3.62
+        },
+        "yartemp": {
+          "temperature_2m": -2.87
+        },
+        "uudl": {
+          "temperature_2m": -4.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -5.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -5.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-14T09:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -4.03
+        },
+        "frunze": {
+          "temperature_2m": -4.08
+        },
+        "east": {
+          "temperature_2m": -3.69
         },
         "yartemp": {
           "temperature_2m": -2.87
