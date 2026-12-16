@@ -54122,45 +54122,51 @@
       "updated_at": "2026-12-16T10:56:00+03:00"
     },
     "2026-12-16T11:00": {
-      "samples": 21,
+      "samples": 28,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -7.31,
             -7.31,
-            -7.33
+            -7.33,
+            -7.54
           ]
         },
         "frunze": {
           "temperature_2m": [
             -8.34,
             -8.34,
-            -8.34
+            -8.34,
+            -8.2
           ]
         },
         "east": {
           "temperature_2m": [
             -7.25,
             -7.44,
-            -7.69
+            -7.69,
+            -7.5
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -5.28,
             -5.27,
-            -5.5
+            -5.5,
+            -5.76
           ]
         },
         "uudl": {
           "temperature_2m": [
             -10.0,
             -10.0,
-            -10.0
+            -10.0,
+            -8.0
           ]
         },
         "wu-ananyino": {
           "temperature_2m": [
+            -9.0,
             -9.0,
             -9.0,
             -9.0
@@ -54170,11 +54176,12 @@
           "temperature_2m": [
             -10.0,
             -10.0,
+            -9.0,
             -9.0
           ]
         }
       },
-      "updated_at": "2026-12-16T11:26:00+03:00"
+      "updated_at": "2026-12-16T11:36:00+03:00"
     }
   },
   "runs": [
@@ -165755,6 +165762,32 @@
         },
         "uudl": {
           "temperature_2m": -10.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -9.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -9.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-16T11:36:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -7.54
+        },
+        "frunze": {
+          "temperature_2m": -8.2
+        },
+        "east": {
+          "temperature_2m": -7.5
+        },
+        "yartemp": {
+          "temperature_2m": -5.76
+        },
+        "uudl": {
+          "temperature_2m": -8.0
         },
         "wu-ananyino": {
           "temperature_2m": -9.0
