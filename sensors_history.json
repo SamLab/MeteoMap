@@ -54144,10 +54144,11 @@
       "updated_at": "2026-12-17T02:56:00+03:00"
     },
     "2026-12-17T03:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
+            -5.82,
             -5.82,
             -5.82
           ]
@@ -54155,11 +54156,13 @@
         "frunze": {
           "temperature_2m": [
             -6.08,
+            -6.09,
             -6.09
           ]
         },
         "east": {
           "temperature_2m": [
+            -5.75,
             -5.75,
             -5.75
           ]
@@ -54167,11 +54170,13 @@
         "yartemp": {
           "temperature_2m": [
             -4.96,
-            -4.98
+            -4.98,
+            -5.11
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -6.0,
             -6.0,
             -6.0
           ]
@@ -54179,17 +54184,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -7.0,
+            -7.0,
             -7.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -6.0,
+            -6.0,
             -6.0
           ]
         }
       },
-      "updated_at": "2026-12-17T03:16:00+03:00"
+      "updated_at": "2026-12-17T03:26:00+03:00"
     }
   },
   "runs": [
@@ -165744,6 +165751,32 @@
         },
         "yartemp": {
           "temperature_2m": -4.98
+        },
+        "uudl": {
+          "temperature_2m": -6.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -7.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -6.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-17T03:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -5.82
+        },
+        "frunze": {
+          "temperature_2m": -6.09
+        },
+        "east": {
+          "temperature_2m": -5.75
+        },
+        "yartemp": {
+          "temperature_2m": -5.11
         },
         "uudl": {
           "temperature_2m": -6.0
