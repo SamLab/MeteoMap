@@ -54196,17 +54196,19 @@
       "updated_at": "2026-12-18T09:56:00+03:00"
     },
     "2026-12-18T10:00": {
-      "samples": 21,
+      "samples": 28,
       "stations": {
         "penaty": {
           "temperature_2m": [
             1.9,
+            1.91,
             1.91,
             1.91
           ]
         },
         "frunze": {
           "temperature_2m": [
+            2.0,
             2.0,
             2.0,
             2.0
@@ -54216,6 +54218,7 @@
           "temperature_2m": [
             1.88,
             1.88,
+            1.88,
             1.88
           ]
         },
@@ -54223,11 +54226,13 @@
           "temperature_2m": [
             2.44,
             2.62,
-            2.57
+            2.57,
+            2.62
           ]
         },
         "uudl": {
           "temperature_2m": [
+            2.0,
             2.0,
             2.0,
             2.0
@@ -54237,6 +54242,7 @@
           "temperature_2m": [
             1.0,
             1.0,
+            1.0,
             1.0
           ]
         },
@@ -54244,11 +54250,12 @@
           "temperature_2m": [
             2.0,
             2.0,
+            2.0,
             2.0
           ]
         }
       },
-      "updated_at": "2026-12-18T10:26:00+03:00"
+      "updated_at": "2026-12-18T10:37:00+03:00"
     }
   },
   "runs": [
@@ -165920,6 +165927,32 @@
         },
         "yartemp": {
           "temperature_2m": 2.57
+        },
+        "uudl": {
+          "temperature_2m": 2.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": 1.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": 2.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-18T10:37:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": 1.91
+        },
+        "frunze": {
+          "temperature_2m": 2.0
+        },
+        "east": {
+          "temperature_2m": 1.88
+        },
+        "yartemp": {
+          "temperature_2m": 2.62
         },
         "uudl": {
           "temperature_2m": 2.0
