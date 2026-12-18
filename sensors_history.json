@@ -54153,16 +54153,18 @@
       "updated_at": "2026-12-19T01:56:00+03:00"
     },
     "2026-12-19T02:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -0.21,
-            -0.23
+            -0.23,
+            -0.21
           ]
         },
         "frunze": {
           "temperature_2m": [
+            -0.44,
             -0.44,
             -0.44
           ]
@@ -54170,17 +54172,20 @@
         "east": {
           "temperature_2m": [
             -0.12,
+            -0.25,
             -0.25
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -0.45,
-            -0.55
+            -0.55,
+            -0.6
           ]
         },
         "uudl": {
           "temperature_2m": [
+            0.0,
             0.0,
             0.0
           ]
@@ -54188,17 +54193,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -1.0,
+            -1.0,
             -1.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -2.0,
+            -2.0,
             -2.0
           ]
         }
       },
-      "updated_at": "2026-12-19T02:15:00+03:00"
+      "updated_at": "2026-12-19T02:21:00+03:00"
     }
   },
   "runs": [
@@ -165763,6 +165770,32 @@
         },
         "yartemp": {
           "temperature_2m": -0.55
+        },
+        "uudl": {
+          "temperature_2m": 0.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -1.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -2.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-19T02:21:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -0.21
+        },
+        "frunze": {
+          "temperature_2m": -0.44
+        },
+        "east": {
+          "temperature_2m": -0.25
+        },
+        "yartemp": {
+          "temperature_2m": -0.6
         },
         "uudl": {
           "temperature_2m": 0.0
