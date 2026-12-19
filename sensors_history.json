@@ -54192,26 +54192,29 @@
       "updated_at": "2026-12-19T23:58:00+03:00"
     },
     "2026-12-20T00:00": {
-      "samples": 21,
+      "samples": 28,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -2.3,
             -2.3,
-            -2.24
+            -2.24,
+            -2.27
           ]
         },
         "frunze": {
           "temperature_2m": [
             -2.4,
             -2.4,
-            -2.4
+            -2.4,
+            -2.45
           ]
         },
         "east": {
           "temperature_2m": [
             -2.0,
             -2.25,
+            -2.06,
             -2.06
           ]
         },
@@ -54219,11 +54222,13 @@
           "temperature_2m": [
             -1.33,
             -1.46,
+            -1.57,
             -1.57
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -2.0,
             -2.0,
             -2.0,
             -2.0
@@ -54233,6 +54238,7 @@
           "temperature_2m": [
             -3.0,
             -3.0,
+            -3.0,
             -3.0
           ]
         },
@@ -54240,11 +54246,12 @@
           "temperature_2m": [
             -3.0,
             -3.0,
+            -3.0,
             -3.0
           ]
         }
       },
-      "updated_at": "2026-12-20T00:26:00+03:00"
+      "updated_at": "2026-12-20T00:36:00+03:00"
     }
   },
   "runs": [
@@ -165971,6 +165978,32 @@
         },
         "frunze": {
           "temperature_2m": -2.4
+        },
+        "east": {
+          "temperature_2m": -2.06
+        },
+        "yartemp": {
+          "temperature_2m": -1.57
+        },
+        "uudl": {
+          "temperature_2m": -2.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -3.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -3.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-20T00:36:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -2.27
+        },
+        "frunze": {
+          "temperature_2m": -2.45
         },
         "east": {
           "temperature_2m": -2.06
