@@ -54233,39 +54233,45 @@
       "updated_at": "2026-12-22T00:56:00+03:00"
     },
     "2026-12-22T01:00": {
-      "samples": 13,
+      "samples": 20,
       "stations": {
         "penaty": {
           "temperature_2m": [
             1.01,
-            0.99
+            0.99,
+            0.97
           ]
         },
         "frunze": {
           "temperature_2m": [
             0.88,
+            0.85,
             0.85
           ]
         },
         "east": {
           "temperature_2m": [
             1.12,
+            1.19,
             1.19
           ]
         },
         "yartemp": {
           "temperature_2m": [
             1.31,
-            1.24
+            1.24,
+            1.32
           ]
         },
         "uudl": {
           "temperature_2m": [
+            1.0,
             1.0
           ]
         },
         "wu-ananyino": {
           "temperature_2m": [
+            0.0,
             0.0,
             0.0
           ]
@@ -54273,11 +54279,12 @@
         "wu-zavolzhskoe": {
           "temperature_2m": [
             0.0,
+            0.0,
             0.0
           ]
         }
       },
-      "updated_at": "2026-12-22T01:16:00+03:00"
+      "updated_at": "2026-12-22T01:26:00+03:00"
     }
   },
   "runs": [
@@ -166137,6 +166144,32 @@
         },
         "yartemp": {
           "temperature_2m": 1.24
+        },
+        "wu-ananyino": {
+          "temperature_2m": 0.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": 0.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-22T01:27:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": 0.97
+        },
+        "frunze": {
+          "temperature_2m": 0.85
+        },
+        "east": {
+          "temperature_2m": 1.19
+        },
+        "yartemp": {
+          "temperature_2m": 1.32
+        },
+        "uudl": {
+          "temperature_2m": 1.0
         },
         "wu-ananyino": {
           "temperature_2m": 0.0
