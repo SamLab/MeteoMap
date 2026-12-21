@@ -54224,34 +54224,39 @@
       "updated_at": "2026-12-21T07:56:00+03:00"
     },
     "2026-12-21T08:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -0.28,
-            -0.18
+            -0.18,
+            -0.1
           ]
         },
         "frunze": {
           "temperature_2m": [
             -0.38,
-            -0.38
+            -0.38,
+            -0.23
           ]
         },
         "east": {
           "temperature_2m": [
             0.12,
-            0.19
+            0.19,
+            0.25
           ]
         },
         "yartemp": {
           "temperature_2m": [
             0.43,
-            0.54
+            0.54,
+            0.6
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -1.0,
             -1.0,
             -1.0
           ]
@@ -54259,17 +54264,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -1.0,
+            -1.0,
             -1.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -1.0,
+            -1.0,
             -1.0
           ]
         }
       },
-      "updated_at": "2026-12-21T08:16:00+03:00"
+      "updated_at": "2026-12-21T08:26:00+03:00"
     }
   },
   "runs": [
@@ -166097,6 +166104,32 @@
         },
         "yartemp": {
           "temperature_2m": 0.54
+        },
+        "uudl": {
+          "temperature_2m": -1.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -1.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -1.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-21T08:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -0.1
+        },
+        "frunze": {
+          "temperature_2m": -0.23
+        },
+        "east": {
+          "temperature_2m": 0.25
+        },
+        "yartemp": {
+          "temperature_2m": 0.6
         },
         "uudl": {
           "temperature_2m": -1.0
