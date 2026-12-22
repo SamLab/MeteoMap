@@ -54232,12 +54232,13 @@
       "updated_at": "2026-12-22T17:56:00+03:00"
     },
     "2026-12-22T18:00": {
-      "samples": 21,
+      "samples": 28,
       "stations": {
         "penaty": {
           "temperature_2m": [
             1.76,
             1.87,
+            1.85,
             1.85
           ]
         },
@@ -54245,11 +54246,13 @@
           "temperature_2m": [
             1.83,
             1.86,
+            1.86,
             1.86
           ]
         },
         "east": {
           "temperature_2m": [
+            2.12,
             2.12,
             2.12,
             2.12
@@ -54259,11 +54262,13 @@
           "temperature_2m": [
             2.51,
             2.49,
-            2.56
+            2.56,
+            2.67
           ]
         },
         "uudl": {
           "temperature_2m": [
+            2.0,
             2.0,
             2.0,
             2.0
@@ -54273,6 +54278,7 @@
           "temperature_2m": [
             1.0,
             1.0,
+            1.0,
             1.0
           ]
         },
@@ -54280,11 +54286,12 @@
           "temperature_2m": [
             1.0,
             1.0,
+            1.0,
             1.0
           ]
         }
       },
-      "updated_at": "2026-12-22T18:26:00+03:00"
+      "updated_at": "2026-12-22T18:37:00+03:00"
     }
   },
   "runs": [
@@ -166167,6 +166174,32 @@
         },
         "yartemp": {
           "temperature_2m": 2.56
+        },
+        "uudl": {
+          "temperature_2m": 2.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": 1.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": 1.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-22T18:37:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": 1.85
+        },
+        "frunze": {
+          "temperature_2m": 1.86
+        },
+        "east": {
+          "temperature_2m": 2.12
+        },
+        "yartemp": {
+          "temperature_2m": 2.67
         },
         "uudl": {
           "temperature_2m": 2.0
