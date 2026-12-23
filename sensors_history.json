@@ -54031,16 +54031,18 @@
       "updated_at": "2026-12-23T16:56:00+03:00"
     },
     "2026-12-23T17:00": {
-      "samples": 12,
+      "samples": 18,
       "stations": {
         "penaty": {
           "temperature_2m": [
             2.15,
-            2.12
+            2.12,
+            2.08
           ]
         },
         "frunze": {
           "temperature_2m": [
+            2.11,
             2.11,
             2.11
           ]
@@ -54048,17 +54050,20 @@
         "east": {
           "temperature_2m": [
             2.44,
-            2.44
+            2.44,
+            2.38
           ]
         },
         "yartemp": {
           "temperature_2m": [
             2.41,
-            2.42
+            2.42,
+            2.44
           ]
         },
         "uudl": {
           "temperature_2m": [
+            2.0,
             2.0,
             2.0
           ]
@@ -54066,11 +54071,12 @@
         "wu-ananyino": {
           "temperature_2m": [
             2.0,
-            2.0
+            2.0,
+            1.0
           ]
         }
       },
-      "updated_at": "2026-12-23T17:16:00+03:00"
+      "updated_at": "2026-12-23T17:26:00+03:00"
     }
   },
   "runs": [
@@ -165589,6 +165595,29 @@
         },
         "wu-ananyino": {
           "temperature_2m": 2.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-23T17:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": 2.08
+        },
+        "frunze": {
+          "temperature_2m": 2.11
+        },
+        "east": {
+          "temperature_2m": 2.38
+        },
+        "yartemp": {
+          "temperature_2m": 2.44
+        },
+        "uudl": {
+          "temperature_2m": 2.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": 1.0
         }
       }
     }
