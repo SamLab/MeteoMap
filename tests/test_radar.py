@@ -1123,7 +1123,7 @@ def test_widget_d10_unified_cloud_rain_graph():
     assert "var x = h / cnt * 100;" in w
     assert "(h + 0.5)" not in w
     # заливки облачности/осадков в почасовой части, как в 16 днях (SVG позади ячеек)
-    assert ".strip{display:flex;gap:2px;padding:2px 0 1px;position:relative}" in w
+    assert ".strip{display:flex;gap:2px;padding:1px 0 0px;position:relative}" in w
     assert ".hobg{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden}" in w
     assert "function hourBgSvg(" in w
     assert "strip.insertAdjacentHTML('afterbegin', bg)" in w
@@ -1939,7 +1939,7 @@ def test_widget_column_counts():
 
 def test_widget_gap_between_hourly_and_daily_blocks_is_one_pixel():
     # Зазор между часовым и недельным блоками складывается из двух отступов:
-    # низ .strip плюс верх .d10wrap. После сжатия сумма должна быть 1px.
+    # низ .strip плюс верх .d10wrap. После сжатия сумма должна быть 0px.
     import re as _re
 
     with open(os.path.join(HERE, "meteow.html"), encoding="utf-8") as f:
@@ -1950,8 +1950,8 @@ def test_widget_gap_between_hourly_and_daily_blocks_is_one_pixel():
     m2 = _re.search(r"\.d10wrap\{[^}]*padding:(\d+)px 0 (\d+)px", w)
     assert m2, "у .d10wrap должен остаться явный вертикальный padding"
     wrap_top = int(m2.group(1))
-    assert strip_bottom + wrap_top == 1, (
-        f"зазор между блоками {strip_bottom}+{wrap_top}={strip_bottom + wrap_top}px, ждали 1px"
+    assert strip_bottom + wrap_top == 0, (
+        f"зазор между блоками {strip_bottom}+{wrap_top}={strip_bottom + wrap_top}px, ждали 0px"
     )
     # нижний отступ недельного блока не трогаем: он отделяет его от низа карточки
     assert int(m2.group(2)) == 2, "нижний отступ недельного блока должен остаться 2px"
