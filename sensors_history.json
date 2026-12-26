@@ -54117,34 +54117,39 @@
       "updated_at": "2026-12-26T03:56:00+03:00"
     },
     "2026-12-26T04:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -3.37,
-            -3.37
+            -3.37,
+            -3.41
           ]
         },
         "frunze": {
           "temperature_2m": [
             -3.64,
+            -3.85,
             -3.85
           ]
         },
         "east": {
           "temperature_2m": [
             -3.06,
-            -2.62
+            -2.62,
+            -2.69
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -2.31,
-            -2.29
+            -2.29,
+            -1.98
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -4.0,
             -4.0,
             -4.0
           ]
@@ -54152,17 +54157,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -5.0,
+            -5.0,
             -5.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -4.0,
+            -4.0,
             -4.0
           ]
         }
       },
-      "updated_at": "2026-12-26T04:16:00+03:00"
+      "updated_at": "2026-12-26T04:26:00+03:00"
     }
   },
   "runs": [
@@ -165901,6 +165908,32 @@
         },
         "yartemp": {
           "temperature_2m": -2.29
+        },
+        "uudl": {
+          "temperature_2m": -4.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -5.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -4.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-26T04:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -3.41
+        },
+        "frunze": {
+          "temperature_2m": -3.85
+        },
+        "east": {
+          "temperature_2m": -2.69
+        },
+        "yartemp": {
+          "temperature_2m": -1.98
         },
         "uudl": {
           "temperature_2m": -4.0
