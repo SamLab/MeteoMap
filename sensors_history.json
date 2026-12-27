@@ -54058,34 +54058,39 @@
       "updated_at": "2026-12-27T21:56:00+03:00"
     },
     "2026-12-27T22:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -2.98,
-            -3.01
+            -3.01,
+            -3.08
           ]
         },
         "frunze": {
           "temperature_2m": [
             -3.12,
+            -3.06,
             -3.06
           ]
         },
         "east": {
           "temperature_2m": [
             -2.88,
-            -2.69
+            -2.69,
+            -2.88
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -2.33,
-            -2.43
+            -2.43,
+            -2.48
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -3.0,
             -3.0,
             -3.0
           ]
@@ -54093,17 +54098,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -4.0,
-            -3.0
+            -3.0,
+            -4.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -4.0,
+            -4.0,
             -4.0
           ]
         }
       },
-      "updated_at": "2026-12-27T22:16:00+03:00"
+      "updated_at": "2026-12-27T22:22:00+03:00"
     }
   },
   "runs": [
@@ -165709,6 +165716,32 @@
         },
         "wu-ananyino": {
           "temperature_2m": -3.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -4.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-27T22:22:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -3.08
+        },
+        "frunze": {
+          "temperature_2m": -3.06
+        },
+        "east": {
+          "temperature_2m": -2.88
+        },
+        "yartemp": {
+          "temperature_2m": -2.48
+        },
+        "uudl": {
+          "temperature_2m": -3.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -4.0
         },
         "wu-zavolzhskoe": {
           "temperature_2m": -4.0
