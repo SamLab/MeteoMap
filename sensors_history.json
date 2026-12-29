@@ -54008,19 +54008,21 @@
       "updated_at": "2026-12-29T18:56:00+03:00"
     },
     "2026-12-29T19:00": {
-      "samples": 28,
+      "samples": 35,
       "stations": {
         "penaty": {
           "temperature_2m": [
             0.35,
             0.37,
             0.46,
-            0.51
+            0.51,
+            0.53
           ]
         },
         "frunze": {
           "temperature_2m": [
             0.19,
+            0.4,
             0.4,
             0.4,
             0.4
@@ -54031,7 +54033,8 @@
             0.88,
             0.75,
             0.75,
-            0.88
+            0.88,
+            1.0
           ]
         },
         "yartemp": {
@@ -54039,11 +54042,13 @@
             0.77,
             0.9,
             1.09,
-            1.04
+            1.04,
+            1.02
           ]
         },
         "uudl": {
           "temperature_2m": [
+            1.0,
             1.0,
             1.0,
             1.0,
@@ -54055,6 +54060,7 @@
             0.0,
             0.0,
             0.0,
+            0.0,
             0.0
           ]
         },
@@ -54063,11 +54069,12 @@
             0.0,
             0.0,
             0.0,
+            0.0,
             0.0
           ]
         }
       },
-      "updated_at": "2026-12-29T19:46:00+03:00"
+      "updated_at": "2026-12-29T19:56:00+03:00"
     }
   },
   "runs": [
@@ -165534,6 +165541,32 @@
         },
         "yartemp": {
           "temperature_2m": 1.04
+        },
+        "uudl": {
+          "temperature_2m": 1.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": 0.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": 0.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-29T19:56:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": 0.53
+        },
+        "frunze": {
+          "temperature_2m": 0.4
+        },
+        "east": {
+          "temperature_2m": 1.0
+        },
+        "yartemp": {
+          "temperature_2m": 1.02
         },
         "uudl": {
           "temperature_2m": 1.0
