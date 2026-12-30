@@ -54012,16 +54012,18 @@
       "updated_at": "2026-12-30T02:56:00+03:00"
     },
     "2026-12-30T03:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             0.15,
-            0.07
+            0.07,
+            0.06
           ]
         },
         "frunze": {
           "temperature_2m": [
+            0.12,
             0.12,
             0.12
           ]
@@ -54029,17 +54031,20 @@
         "east": {
           "temperature_2m": [
             0.19,
+            0.19,
             0.19
           ]
         },
         "yartemp": {
           "temperature_2m": [
             0.73,
-            0.65
+            0.65,
+            0.69
           ]
         },
         "uudl": {
           "temperature_2m": [
+            0.0,
             0.0,
             0.0
           ]
@@ -54047,17 +54052,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -1.0,
-            0.0
+            0.0,
+            -1.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             0.0,
+            0.0,
             0.0
           ]
         }
       },
-      "updated_at": "2026-12-30T03:16:00+03:00"
+      "updated_at": "2026-12-30T03:22:00+03:00"
     }
   },
   "runs": [
@@ -165434,6 +165441,32 @@
         },
         "wu-ananyino": {
           "temperature_2m": 0.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": 0.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-30T03:22:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": 0.06
+        },
+        "frunze": {
+          "temperature_2m": 0.12
+        },
+        "east": {
+          "temperature_2m": 0.19
+        },
+        "yartemp": {
+          "temperature_2m": 0.69
+        },
+        "uudl": {
+          "temperature_2m": 0.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -1.0
         },
         "wu-zavolzhskoe": {
           "temperature_2m": 0.0
