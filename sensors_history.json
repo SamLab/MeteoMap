@@ -54021,16 +54021,18 @@
       "updated_at": "2026-12-30T21:56:00+03:00"
     },
     "2026-12-30T22:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -1.41,
+            -1.33,
             -1.33
           ]
         },
         "frunze": {
           "temperature_2m": [
+            -1.63,
             -1.63,
             -1.63
           ]
@@ -54038,17 +54040,20 @@
         "east": {
           "temperature_2m": [
             -1.25,
-            -1.31
+            -1.31,
+            -1.19
           ]
         },
         "yartemp": {
           "temperature_2m": [
             -0.92,
-            -0.76
+            -0.76,
+            -0.68
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -2.0,
             -2.0,
             -2.0
           ]
@@ -54056,17 +54061,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -2.0,
+            -2.0,
             -2.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -3.0,
+            -3.0,
             -3.0
           ]
         }
       },
-      "updated_at": "2026-12-30T22:16:00+03:00"
+      "updated_at": "2026-12-30T22:26:00+03:00"
     }
   },
   "runs": [
@@ -165396,6 +165403,32 @@
         },
         "yartemp": {
           "temperature_2m": -0.76
+        },
+        "uudl": {
+          "temperature_2m": -2.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -2.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -3.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-30T22:27:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -1.33
+        },
+        "frunze": {
+          "temperature_2m": -1.63
+        },
+        "east": {
+          "temperature_2m": -1.19
+        },
+        "yartemp": {
+          "temperature_2m": -0.68
         },
         "uudl": {
           "temperature_2m": -2.0
