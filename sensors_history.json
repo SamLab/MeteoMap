@@ -54007,16 +54007,18 @@
       "updated_at": "2026-12-31T09:56:00+03:00"
     },
     "2026-12-31T10:00": {
-      "samples": 14,
+      "samples": 21,
       "stations": {
         "penaty": {
           "temperature_2m": [
             0.06,
-            0.06
+            0.06,
+            0.1
           ]
         },
         "frunze": {
           "temperature_2m": [
+            -0.08,
             -0.08,
             -0.08
           ]
@@ -54024,17 +54026,20 @@
         "east": {
           "temperature_2m": [
             0.38,
-            0.38
+            0.38,
+            0.62
           ]
         },
         "yartemp": {
           "temperature_2m": [
             0.63,
-            0.74
+            0.74,
+            0.82
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -1.0,
             -1.0,
             -1.0
           ]
@@ -54042,17 +54047,19 @@
         "wu-ananyino": {
           "temperature_2m": [
             -1.0,
+            -1.0,
             -1.0
           ]
         },
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -1.0,
+            -1.0,
             -1.0
           ]
         }
       },
-      "updated_at": "2026-12-31T10:16:00+03:00"
+      "updated_at": "2026-12-31T10:26:00+03:00"
     }
   },
   "runs": [
@@ -165330,6 +165337,32 @@
         },
         "yartemp": {
           "temperature_2m": 0.74
+        },
+        "uudl": {
+          "temperature_2m": -1.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -1.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -1.0
+        }
+      }
+    },
+    {
+      "t": "2026-12-31T10:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": 0.1
+        },
+        "frunze": {
+          "temperature_2m": -0.08
+        },
+        "east": {
+          "temperature_2m": 0.62
+        },
+        "yartemp": {
+          "temperature_2m": 0.82
         },
         "uudl": {
           "temperature_2m": -1.0
