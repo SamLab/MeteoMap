@@ -54050,22 +54050,25 @@
       "updated_at": "2027-01-02T14:56:00+03:00"
     },
     "2027-01-02T15:00": {
-      "samples": 13,
+      "samples": 20,
       "stations": {
         "penaty": {
           "temperature_2m": [
             -4.83,
-            -4.82
+            -4.82,
+            -4.85
           ]
         },
         "frunze": {
           "temperature_2m": [
             -4.85,
-            -4.85
+            -4.85,
+            -4.83
           ]
         },
         "east": {
           "temperature_2m": [
+            -4.31,
             -4.31,
             -4.31
           ]
@@ -54073,11 +54076,13 @@
         "yartemp": {
           "temperature_2m": [
             -3.56,
-            -3.65
+            -3.65,
+            -3.57
           ]
         },
         "uudl": {
           "temperature_2m": [
+            -5.0,
             -5.0,
             -5.0
           ]
@@ -54085,16 +54090,18 @@
         "wu-zavolzhskoe": {
           "temperature_2m": [
             -5.0,
+            -5.0,
             -5.0
           ]
         },
         "wu-ananyino": {
           "temperature_2m": [
+            -6.0,
             -6.0
           ]
         }
       },
-      "updated_at": "2027-01-02T15:16:00+03:00"
+      "updated_at": "2027-01-02T15:26:00+03:00"
     }
   },
   "runs": [
@@ -165321,6 +165328,32 @@
         },
         "yartemp": {
           "temperature_2m": -3.65
+        },
+        "uudl": {
+          "temperature_2m": -5.0
+        },
+        "wu-ananyino": {
+          "temperature_2m": -6.0
+        },
+        "wu-zavolzhskoe": {
+          "temperature_2m": -5.0
+        }
+      }
+    },
+    {
+      "t": "2027-01-02T15:26:00+03:00",
+      "stations": {
+        "penaty": {
+          "temperature_2m": -4.85
+        },
+        "frunze": {
+          "temperature_2m": -4.83
+        },
+        "east": {
+          "temperature_2m": -4.31
+        },
+        "yartemp": {
+          "temperature_2m": -3.57
         },
         "uudl": {
           "temperature_2m": -5.0
